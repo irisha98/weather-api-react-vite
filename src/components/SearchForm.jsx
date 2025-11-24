@@ -4,7 +4,6 @@ export function SearchForm({onSearch}) {
     const handleSubmit = (e) => {
         e.preventDefault();
         onSearch(city)
-        console.log("Searching weather for:", city);
     }
 
     return(
